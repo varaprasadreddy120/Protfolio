@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PULLAGURLA VARAPRASAD REDDY | Portfolio</title>
+
+  <style>
+    /* ====== GLOBAL STYLES ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0a192f 0%, #102a43 50%, #0b2239 100%);
+      color: #e6f1ff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #7dd3fc;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #020617, #0f172a, #020617);
+      box-shadow: 0 10px 35px rgba(56, 189, 248, 0.25);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .profile-pic {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid #38bdf8;
+      object-fit: cover;
+      box-shadow: 0 0 30px rgba(56, 189, 248, 0.7);
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.08);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #e6f1ff;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.05rem;
+    }
+
+    /* ====== NAVIGATION ====== */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      background: #020617;
+      border-bottom: 2px solid rgba(56, 189, 248, 0.3);
+    }
+
+    nav a {
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      background: rgba(56, 189, 248, 0.15);
+    }
+
+    /* ====== SECTIONS ====== */
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 30px;
+      background: linear-gradient(135deg, #020617, #0f172a);
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      transition: 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 45px rgba(56, 189, 248, 0.25);
+    }
+
+    h2 {
+      color: #38bdf8;
+      border-left: 5px solid #38bdf8;
+      padding-left: 12px;
+      margin-bottom: 18px;
+      font-size: 1.9rem;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      padding: 8px 0;
+      color: #cbd5f5;
+    }
+
+    /* ====== CONTACT ====== */
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 1.1rem;
+    }
+
+    .contact-info strong {
+      color: #38bdf8;
+      margin-right: 6px;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+      color: #38bdf8;
+      border-top: 2px solid rgba(56, 189, 248, 0.3);
+      margin-top: 60px;
+    }
+
+    /* ====== ANIMATIONS ====== */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: 0.6s ease;
+    }
+
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <img src="pic.jpeg" alt="PULLAGURLA VARAPRASAD REDDY" class="profile-pic" />
+      <div>
+        <h1>PULLAGURLA VARAPRASAD REDDY</h1>
+        <p>Aspiring Software Developer | Web Development Enthusiast</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about" data-animate>
+    <h2>About Me</h2>
+    <p>
+      Hello! I'm <strong>PULLAGURLA VARAPRASAD REDDY</strong>, a passionate software
+      developer from Telangana, India. I enjoy building responsive web
+      applications and continuously improving my technical skills.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" data-animate>
+    <h2>Education</h2>
+    <ul>
+      <li><strong>SACRED HEART HIGH SCHOOL</strong>, MOTHKUR ,YADADRI BHUVANGIRI</li>
+      <li><strong>SR Junior College</strong>, BONGLOOR , RANGAREDDY DISTtrict</li>
+      <li><strong>SR University</strong>, Hanumakonda</li>
+    </ul>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" data-animate>
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Node.js, Express</li>
+      <li>Git & GitHub</li>
+      <li>Responsive Web Design</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" data-animate>
+    <h2>Projects</h2>
+    <p>
+      I have worked on personal web development projects and continuously
+      expand my portfolio with practical applications.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" data-animate>
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p><strong>📞 Phone:</strong> <a href="tel:63018 19214">63018 19214</a></p>
+      <p><strong>📧 Email:</strong> <a href="mailto:pulagurlavaraprasadreddy@gmail.com">pulagurlavaraprasadreddy@gmail.com</a></p>
+      <p><strong>🔗 LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/vara-prasad-reddy-pulagurla-53565233a" target="_blank">
+          PULLAGURLA VARAPRASAD REDDY
+        </a>
+      </p>
+      <p><strong>🐙 GitHub:</strong>
+        <a href="https://github.com/2403a51006-gif" target="_blank">
+          github.com/2403a51006-gif
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 PULLAGURLA VARAPRASAD REDDY | Portfolio
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const elements = document.querySelectorAll("[data-animate]");
+    const showOnScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+      elements.forEach(el => {
+        if (el.getBoundingClientRect().top < trigger) {
+          el.classList.add("visible");
+        }
+      });
+    };
+    window.addEventListener("scroll", showOnScroll);
+    window.addEventListener("load", showOnScroll);
+  </script>
+
+</body>
+</html>
